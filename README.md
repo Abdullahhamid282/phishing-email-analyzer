@@ -121,10 +121,13 @@ phishing-email-analyzer/
 ├── README.md
 │
 └── screenshots/
-    ├── phishing-analysis-output-1.png
     ├── ioc-extraction.png
-    ├── soc-analysis-summary.png
-    └── results-report.png
+    ├── phishing-analysis-output-1.png
+    ├── phishing-analysis-output-2.png
+    ├── phishing-analysis-output-3.png
+    ├── phishing-analysis-output-4.png
+    ├── results-report.png
+    └── soc-analysis-summary.png
 ```
 
 ## How to Run
