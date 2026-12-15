@@ -1,6 +1,10 @@
 # Phishing Email Analyzer
 
+**Project Type:** Cybersecurity | SOC Analyst Portfolio Project
+
 A Python-based cybersecurity project that simulates SOC Tier 1 email security analysis through phishing indicator detection, risk classification, IOC extraction, and investigation reporting.
+
+Developed as a hands-on portfolio project to demonstrate practical phishing analysis and incident investigation skills relevant to an entry-level SOC Analyst role.
 
 ## Project Overview
 
@@ -108,6 +112,7 @@ The test dataset also demonstrates successful extraction of an email address and
 
 ![CSV Investigation Report](screenshots/results-report.png)
 
+
 ## Project Structure
 
 ```text
@@ -146,7 +151,7 @@ phishing-email-analyzer/
 
 ## Limitations and Future Improvements
 
-Current limitations:
+**Current limitations:**
 - Uses predefined rule-based detection.
 - Does not verify SPF, DKIM, or DMARC.
 - Does not use external domain or IP reputation services.
@@ -154,7 +159,7 @@ Current limitations:
 - Does not perform URL sandboxing.
 - Uses exact hostname comparison for domain review.
 
-Possible future improvements:
+**Possible future improvements:**
 - Integrate threat intelligence APIs.
 - Add email header analysis.
 - Implement SPF, DKIM, and DMARC checks.
@@ -166,8 +171,3 @@ Possible future improvements:
 ## Disclaimer
 
 This project uses a simulated dataset and illustrative indicators for educational purposes. Risk classifications are intended for initial triage and do not prove that an email is malicious or legitimate. Do not treat the sample indicators as real threat intelligence.
-
----
-
-**Author:** Cybersecurity Portfolio Project  
-**Category:** SOC Analysis | Email Security | Python Automation
