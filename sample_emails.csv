@@ -1,0 +1,10 @@
+Email_ID,Sender,Subject,Body
+E001,security-alert@secure-example.com,Unusual Login Attempt,"We detected an unusual login attempt. Review your account at https://secure-example.com/login"
+E002,account.verify@mail-example.net,URGENT: Verify Your Account Immediately,"Your account will be suspended today. Verify your password immediately at http://account-verify.example.net/login"
+E003,paypal-security@payment-example.org,Payment Account Suspended,"Your payment account has been restricted. Confirm your details at http://payment-check.example.org/verify"
+E004,hr@company-example.com,Monthly Team Meeting,"Hello team, our monthly meeting is scheduled for Friday at 10 AM. Please review the attached agenda."
+E005,unknown.sender@random-example.net,You Have Won a Prize!,"Congratulations! You have won a prize. Claim your reward now at http://claim-prize.example.net/reward"
+E006,it-support@internal-example.com,Password Reset Confirmation,"Your password reset request has been received. Contact the IT department if you did not request this change."
+E007,admin@security-example.org,Action Required: Update Your Password,"Your password expires today. Click http://password-update.example.org/account to prevent account suspension."
+E008,newsletter@updates-example.com,Weekly Security Newsletter,"Here are this week's cybersecurity tips. Read our educational article at https://updates.example.com/security-news"
+E009,security.notice@sample-example.com,Security Verification Required,"Contact analyst@example.com for assistance. Reference server IP: 192.0.2.10. Verify your account immediately."

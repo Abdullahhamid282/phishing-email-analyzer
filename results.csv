@@ -1,0 +1,10 @@
+Email_ID,Sender,Sender_Domain,Subject,Risk_Score,Classification,URLs,Email_Addresses,IP_Addresses,Indicators,Domain_Findings
+E001,security-alert@secure-example.com,secure-example.com,Unusual Login Attempt,0,Low Risk,https://secure-example.com/login,,,,
+E002,account.verify@mail-example.net,mail-example.net,URGENT: Verify Your Account Immediately,5,High Risk,http://account-verify.example.net/login,,,Urgency or account pressure detected (+2); Account or credential action requested (+2); Insecure HTTP link detected (+1),Sender domain differs from URL domain: account-verify.example.net
+E003,paypal-security@payment-example.org,payment-example.org,Payment Account Suspended,5,High Risk,http://payment-check.example.org/verify,,,Urgency or account pressure detected (+2); Account or credential action requested (+2); Insecure HTTP link detected (+1),Sender domain differs from URL domain: payment-check.example.org
+E004,hr@company-example.com,company-example.com,Monthly Team Meeting,0,Low Risk,,,,,
+E005,unknown.sender@random-example.net,random-example.net,You Have Won a Prize!,3,Medium Risk,http://claim-prize.example.net/reward,,,Prize or reward language detected (+2); Insecure HTTP link detected (+1),Sender domain differs from URL domain: claim-prize.example.net
+E006,it-support@internal-example.com,internal-example.com,Password Reset Confirmation,0,Low Risk,,,,,
+E007,admin@security-example.org,security-example.org,Action Required: Update Your Password,5,High Risk,http://password-update.example.org/account,,,Urgency or account pressure detected (+2); Account or credential action requested (+2); Insecure HTTP link detected (+1),Sender domain differs from URL domain: password-update.example.org
+E008,newsletter@updates-example.com,updates-example.com,Weekly Security Newsletter,0,Low Risk,https://updates.example.com/security-news,,,,Sender domain differs from URL domain: updates.example.com
+E009,security.notice@sample-example.com,sample-example.com,Security Verification Required,4,High Risk,,analyst@example.com,192.0.2.10,Urgency or account pressure detected (+2); Account or credential action requested (+2),
